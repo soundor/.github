@@ -1,0 +1,10 @@
+# pnpm reads its settings from this file; the repository is a single package.
+
+engineStrict: true
+
+# Two days: a release that is pulled soon after publishing never gets here.
+minimumReleaseAge: 2880
+
+autoInstallPeers: false
+
+strictPeerDependencies: true
