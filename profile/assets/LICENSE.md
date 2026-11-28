@@ -21,6 +21,11 @@ Files in this directory:
 - `soundor-logo.svg`
 - `soundor-logo-on-dark.svg`
 
+The screenshots `orbit.webp` and `prism.webp` are copies of the plugin
+captures in `soundor/soundor`'s `apps/website/public/plugins/`. They show the
+Soundor Orbit and Soundor Prism interfaces, including their logos, which stay
+under the same guidelines.
+
 Nothing here restricts what the law allows without permission, such as naming
 Soundor to describe what your software works with. The name is set in Space
 Grotesk (SIL Open Font License 1.1) and outlined to paths; no font file is

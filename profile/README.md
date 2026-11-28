@@ -1,53 +1,78 @@
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/soundor-logo-on-dark.svg">
-  <img alt="Soundor" src="assets/soundor-logo.svg" height="64">
-</picture>
+# A new way to build audio plugins.
 
-An open-source ecosystem for building and using audio plugins.
+Soundor brings modern software development to audio. Write a plugin's
+interface in React and TypeScript, its sound in Rust, and run it as a native
+VST3 plugin or in the browser — with the freedom to create, experiment, and
+share.
 
-Soundor brings modern software development tools to audio plugin development,
-combining React-based interfaces, Rust-powered audio processing, and native and
-web runtimes.
+We build the tools we want to use ourselves: an open-source framework, a
+growing set of libraries for audio interfaces, and real audio plugins made with
+them.
 
-[Website](https://soundor.dev) · [Framework](https://github.com/soundor/soundor)
+**[soundor.dev](https://soundor.dev)** ·
+[Getting started](https://soundor.dev/docs/getting-started) ·
+[Documentation](https://soundor.dev/docs)
 
-## Developer Tools
+## For developers
 
-| Project                                                     | Description                                                              |
-| ----------------------------------------------------------- | ------------------------------------------------------------------------ |
-| [Soundor](https://github.com/soundor/soundor)               | A framework for building audio plugins with React, TypeScript, and Rust. |
-| [Soundor Components](https://github.com/soundor/components) | A UI component library designed for audio applications.                  |
-| [Soundor Icons](https://github.com/soundor/icons)           | Open-source icon collections for Soundor applications.                   |
+Three projects that work together, from the first parameter to a finished
+plugin.
 
-## Audio Plugins
+**[Soundor](https://github.com/soundor/soundor)** is the framework. You declare
+a plugin once, build its UI with React and TypeScript, and process audio in
+Rust. The same plugin runs natively as a VST3 and in the browser, with a dev
+server, a CLI, and tests along the way.<br>
+[Docs](https://soundor.dev/docs) · [Source](https://github.com/soundor/soundor)
 
-Free and open-source audio plugins built with Soundor, as VST3 plugins and in
-the browser.
+**[Soundor Components](https://github.com/soundor/components)** are the
+controls audio interfaces are made of: knobs, faders, meters, XY pads, EQ
+curves, and envelope editors. Bind one to a parameter and it takes its range,
+formatting, and host gestures; every control works with the keyboard and screen
+readers. Orbit and Prism are built with them.<br>
+[Showcase](https://components.soundor.dev) ·
+[Source](https://github.com/soundor/components)
 
-| Project                                    | Description                                              |
-| ------------------------------------------ | -------------------------------------------------------- |
-| [Soundor Orbit](https://orbit.soundor.dev) | A three-voice stereo delay.                              |
-| [Soundor Prism](https://prism.soundor.dev) | A parametric equalizer with real-time spectrum analysis. |
+**[Soundor Icons](https://github.com/soundor/icons)** bring Lucide, Tabler,
+Phosphor, Heroicons, and Material Symbols to Soundor in one package, drawn
+natively in a plugin and as SVG in the browser. Each collection keeps its own
+license.<br>
+[Browse icons](https://icons.soundor.dev) ·
+[Source](https://github.com/soundor/icons)
 
-## Our Philosophy
+## For musicians
 
-- **Open source.** Build in public and make audio technology accessible.
-- **Developer experience.** Make audio plugin development approachable without
-  sacrificing technical capabilities.
-- **Performance.** Combine modern development tools with native execution and
-  real-time audio processing.
-- **Cross-platform.** Build audio applications for desktop and web using a
-  shared codebase.
+Free and open-source audio plugins. Built with Soundor, made for making music.
+Each one runs as a VST3 on Linux and Windows, and right in your browser.
 
-## Contributing
+<a href="https://orbit.soundor.dev"><img src="assets/orbit.webp" width="640" alt="Soundor Orbit: an echo map with three numbered delay voices above knobs for feedback, tone, motion, spread, and mix, and a Hold button."></a>
 
-Contributions, feedback, and ideas are welcome across all Soundor projects.
-Visit the individual repositories to get involved.
+**[Soundor Orbit](https://orbit.soundor.dev)** is a three-voice stereo delay.
+Drag each echo on the map to set its timing and level, shape the feedback,
+tone, motion, and stereo spread, and hold the repeats as a loop.<br>
+[Try it](https://orbit.soundor.dev) ·
+[Download](https://github.com/soundor/orbit/releases/latest) ·
+[Source](https://github.com/soundor/orbit)
+
+<a href="https://prism.soundor.dev"><img src="assets/prism.webp" width="640" alt="Soundor Prism: an EQ curve with five numbered bands over a live spectrum, a band inspector below, and input and output meters."></a>
+
+**[Soundor Prism](https://prism.soundor.dev)** is a parametric equalizer. Shape
+up to 24 bands directly on the response graph, across stereo, left, right, mid,
+or side, and watch the signal in a real-time spectrum analyzer.<br>
+[Try it](https://prism.soundor.dev) ·
+[Download](https://github.com/soundor/prism/releases/latest) ·
+[Source](https://github.com/soundor/prism)
+
+## Built in the open
+
+We believe powerful audio software should be accessible to everyone, whether
+you're writing your first plugin or making your next track.
+
+Soundor is built in the open, with a focus on developer experience, thoughtful
+interfaces, real-time audio processing, and the freedom to experiment. Ideas,
+bug reports, and pull requests are welcome in every repository.
 
 ## License & Branding
 
-Soundor projects are released under open-source licenses. See each repository
-for its specific licensing terms.
-
-Soundor names, logos, and branding assets are subject to separate branding
-guidelines: see the [Soundor Brand Guidelines](https://soundor.dev/brand).
+Each Soundor project has its own open-source license; see its repository for
+the terms. The Soundor names and logos are covered separately by the
+[Soundor Brand Guidelines](https://soundor.dev/brand).
