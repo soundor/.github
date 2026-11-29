@@ -10,7 +10,7 @@ audio plugin.
 ## README structure
 
 Sections come in this order. Leave out a section that has nothing to say,
-except **Ecosystem** and **License & Branding**, which every README has.
+except **License & Branding**, which every README has.
 
 | #   | Part                        | Heading                 |
 | --- | --------------------------- | ----------------------- |
@@ -24,8 +24,7 @@ except **Ecosystem** and **License & Branding**, which every README has.
 | 8   | Documentation               | `## Documentation`      |
 | 9   | Development                 | `## Development`        |
 | 10  | Contributing                | `## Contributing`       |
-| 11  | Ecosystem                   | `## Ecosystem`          |
-| 12  | License & Branding          | `## License & Branding` |
+| 11  | License & Branding          | `## License & Branding` |
 
 Parts 1 to 5 form the header, before the first heading. Project-specific
 sections (a table of runtimes, an icon collection list) go between
@@ -128,28 +127,6 @@ version, the license. No badges for downloads, stars, or social media.
 - State requirements (Node.js, Rust, platform toolchains) by major version,
   and link to the file or page that pins them, instead of repeating exact
   versions.
-
-## Ecosystem section
-
-Every Soundor README ends, before **License & Branding**, with the same table.
-The current project is shown in bold, not linked.
-
-```md
-## Ecosystem
-
-| Project                                                     | Description                                                              |
-| ----------------------------------------------------------- | ------------------------------------------------------------------------ |
-| [Soundor](https://github.com/soundor/soundor)               | A framework for building audio plugins with React, TypeScript, and Rust. |
-| [Soundor Components](https://github.com/soundor/components) | A UI component library designed for audio applications.                  |
-| [Soundor Icons](https://github.com/soundor/icons)           | Open-source icon collections for Soundor applications.                   |
-| [Soundor Orbit](https://github.com/soundor/orbit)           | A three-voice stereo delay.                                              |
-| [Soundor Prism](https://github.com/soundor/prism)           | A parametric equalizer with real-time spectrum analysis.                 |
-```
-
-These descriptions are canonical: the [organization profile](../profile/README.md)
-uses the same ones. When a project is added, renamed, or redescribed, update
-this table, the profile, and the templates together. The tables are maintained
-by hand.
 
 ## License & Branding
 
