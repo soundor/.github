@@ -15,14 +15,20 @@ them.
 
 ## For developers
 
-Three projects that work together, from the first parameter to a finished
-plugin.
+Tools that work together, from the first parameter to a finished plugin.
 
 **[Soundor](https://github.com/soundor/soundor)** is the framework. You declare
 a plugin once, build its UI with React and TypeScript, and process audio in
 Rust. The same plugin runs natively as a VST3 and in the browser, with a dev
 server, a CLI, and tests along the way.<br>
 [Docs](https://soundor.dev/docs) · [Source](https://github.com/soundor/soundor)
+
+**[Soundor Skills](https://github.com/soundor/skills)** guide your AI coding
+agent through building audio plugins with Soundor. Describe the plugin you
+want, and the skills guide the agent through project setup, audio processing,
+UI design, and testing.<br>
+[Build your first plugin with AI](https://skills.soundor.dev/docs/first-plugin) ·
+[Source](https://github.com/soundor/skills)
 
 **[Soundor Components](https://github.com/soundor/components)** are the
 controls audio interfaces are made of: knobs, faders, meters, XY pads, EQ
