@@ -5,7 +5,7 @@ new repositories and for changes that touch more than one project.
 
 | Standard                          | Covers                                                                   |
 | --------------------------------- | ------------------------------------------------------------------------ |
-| [Documentation](documentation.md) | README structure, logos, naming, links, badges, the ecosystem section    |
+| [Documentation](documentation.md) | README structure, logos, naming, links, badges                           |
 | [Tooling](tooling.md)             | Node.js, Corepack, pnpm, pinning, lockfiles, Oxfmt, Oxlint, script names |
 | [CI](ci.md)                       | GitHub Actions workflows: triggers, runners, permissions, pins, timeouts |
 | [Security](security.md)           | Supply-chain controls, Dependabot, secrets, and repository settings      |

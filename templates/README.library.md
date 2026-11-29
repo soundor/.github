@@ -90,19 +90,6 @@ Contributions, bug reports, and ideas are welcome. Open an
 [issue](https://github.com/soundor/{{REPOSITORY}}/issues) to discuss a change
 before a large pull request{{CONTRIBUTING_LINK}}.
 
-## Ecosystem
-
-<!-- Keep this table identical in every Soundor README. Show the current
-     project in bold instead of linking it: | **Soundor Orbit** | … | -->
-
-| Project                                                     | Description                                                              |
-| ----------------------------------------------------------- | ------------------------------------------------------------------------ |
-| [Soundor](https://github.com/soundor/soundor)               | A framework for building audio plugins with React, TypeScript, and Rust. |
-| [Soundor Components](https://github.com/soundor/components) | A UI component library designed for audio applications.                  |
-| [Soundor Icons](https://github.com/soundor/icons)           | Open-source icon collections for Soundor applications.                   |
-| [Soundor Orbit](https://github.com/soundor/orbit)           | A three-voice stereo delay.                                              |
-| [Soundor Prism](https://github.com/soundor/prism)           | A parametric equalizer with real-time spectrum analysis.                 |
-
 ## License & Branding
 
 <!-- Use the license in this repository's LICENSE file, and only that one:
