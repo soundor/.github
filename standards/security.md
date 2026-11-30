@@ -18,6 +18,9 @@ it on.
   [tooling](tooling.md#dependency-versions).
 - **Frozen lockfiles.** CI installs with `--frozen-lockfile`, so it installs
   exactly what was reviewed.
+- **Node.js security releases.** Prioritize updates to the approved LTS line
+  across repositories after checking the official
+  [Node.js security advisories](https://nodejs.org/en/blog/vulnerability).
 - **Review.** A dependency update is a code change: read its changelog, look
   at the lockfile diff for packages that are new or have new install scripts,
   and let CI pass before merging. Nothing is merged automatically.
@@ -55,6 +58,11 @@ Every repository has `.github/dependabot.yml` with:
 
 Dependabot keeps exact versions exact and action pins as SHAs with their
 version comment.
+
+Maintainers update the Node.js pin in `.nvmrc` manually. GitHub's
+[supported Dependabot ecosystems](https://docs.github.com/en/code-security/dependabot/ecosystems-supported-by-dependabot/supported-ecosystems-and-repositories)
+do not document Node.js runtime pin updates; the npm updater can read
+`.nvmrc` to select its runtime, but does not update the pin.
 
 A security update can propose a version younger than `minimumReleaseAge`; its
 install then fails until the version is two days old, or until a maintainer
