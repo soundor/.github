@@ -11,11 +11,16 @@ These apply to every repository with a `package.json`.
 
 ### Node.js
 
-- Pin the exact Node.js version in `.nvmrc`, which CI reads with
-  `actions/setup-node`'s `node-version-file`.
-- Declare the major of that version in `package.json` `engines.node`
+- Pin the same approved Node.js LTS version in the root `.nvmrc` of every
+  Node.js repository. The [organization's `.nvmrc`](../.nvmrc) is the
+  reference. Use `major.minor.patch` without a `v` prefix.
+- Use that pin for development, CI, and release builds. Do not use floating
+  versions such as `24`, `24.x`, `lts/*`, or `latest`, or duplicate the pin in
+  CI configuration. See [CI toolchain setup](ci.md#toolchain-setup).
+- Declare the major of that version in the development root's `engines.node`
   (`">=N <N+1"`), and set `engineStrict: true` in `pnpm-workspace.yaml` so pnpm
-  enforces it.
+  enforces it. Published packages declare their supported Node.js ranges
+  independently of the development pin.
 - Move to a new Node.js major in one change: `.nvmrc`, `engines.node`, and
   `@types/node` where it is used.
 

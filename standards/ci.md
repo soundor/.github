@@ -97,9 +97,11 @@ duration: 10 minutes for format and lint, longer for native builds.
 
 **Required**
 
-- Node.js from `.nvmrc` with `actions/setup-node` (`node-version-file`), and
-  pnpm through Corepack (`corepack enable`, `corepack install`). Set
-  `package-manager-cache: false`, so caching stays explicit.
+- In CI and release jobs, configure `actions/setup-node` with
+  `node-version-file: .nvmrc` and `check-latest: false`. Keep intentional
+  compatibility test matrices separate from this default.
+- Provision pnpm through Corepack (`corepack enable`, `corepack install`).
+  Set `package-manager-cache: false`, so caching stays explicit.
 - Install with `pnpm install --frozen-lockfile`.
 
 **Recommended**
