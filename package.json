@@ -11,8 +11,8 @@
     "lint:fix": "oxlint --fix --deny-warnings --no-error-on-unmatched-pattern ."
   },
   "devDependencies": {
-    "oxfmt": "0.79.0",
-    "oxlint": "1.94.0"
+    "oxfmt": "0.80.0",
+    "oxlint": "1.95.0"
   },
   "engines": {
     "node": ">=24 <25",
