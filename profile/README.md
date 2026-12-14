@@ -11,7 +11,8 @@ them.
 
 **[soundor.dev](https://soundor.dev)** ·
 [Getting started](https://soundor.dev/docs/getting-started) ·
-[Documentation](https://soundor.dev/docs)
+[Documentation](https://soundor.dev/docs) ·
+[Blog](https://blog.soundor.dev/)
 
 ## For developers
 
@@ -79,6 +80,10 @@ bug reports, and pull requests are welcome in every repository.
 
 ## License & Branding
 
-Each Soundor project has its own open-source license; see its repository for
-the terms. The Soundor names and logos are covered separately by the
-[Soundor Brand Guidelines](https://soundor.dev/brand).
+Each Soundor project has its own licensing terms; see its repository for
+details. The [Soundor Blog's licensing notice](https://github.com/soundor/blog/blob/main/LICENSING.md)
+covers its MIT-licensed site code and code examples, and its CC BY-NC-ND 4.0
+article text and original illustrations.
+
+See the [Soundor Brand Guidelines](https://soundor.dev/brand) for use of the
+Soundor names and logos.
