@@ -10,8 +10,8 @@ growing set of libraries for audio interfaces, and real audio plugins made with
 them.
 
 **[soundor.dev](https://soundor.dev)** ·
-[Getting started](https://soundor.dev/docs/getting-started) ·
-[Documentation](https://soundor.dev/docs) ·
+[Getting started](https://soundor.dev/docs/getting-started/) ·
+[Documentation](https://soundor.dev/docs/) ·
 [Blog](https://blog.soundor.dev/)
 
 ## For developers
@@ -22,13 +22,13 @@ Tools that work together, from the first parameter to a finished plugin.
 a plugin once, build its UI with React and TypeScript, and process audio in
 Rust. The same plugin runs natively as a VST3 and in the browser, with a dev
 server, a CLI, and tests along the way.<br>
-[Docs](https://soundor.dev/docs) · [Source](https://github.com/soundor/soundor)
+[Docs](https://soundor.dev/docs/) · [Source](https://github.com/soundor/soundor)
 
 **[Soundor Skills](https://github.com/soundor/skills)** guide your AI coding
 agent through building audio plugins with Soundor. Describe the plugin you
 want, and the skills guide the agent through project setup, audio processing,
 UI design, and testing.<br>
-[Build your first plugin with AI](https://skills.soundor.dev/docs/first-plugin) ·
+[Build your first plugin with AI](https://skills.soundor.dev/docs/first-plugin/) ·
 [Source](https://github.com/soundor/skills)
 
 **[Soundor Components](https://github.com/soundor/components)** are the
@@ -85,5 +85,5 @@ details. The [Soundor Blog's licensing notice](https://github.com/soundor/blog/b
 covers its MIT-licensed site code and code examples, and its CC BY-NC-ND 4.0
 article text and original illustrations.
 
-See the [Soundor Brand Guidelines](https://soundor.dev/brand) for use of the
+See the [Soundor Brand Guidelines](https://soundor.dev/brand/) for use of the
 Soundor names and logos.

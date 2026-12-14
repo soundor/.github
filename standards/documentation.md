@@ -135,7 +135,7 @@ version, the license. No badges for downloads, stars, or social media.
   actually has; never infer it from the project type.
 - Say that the Soundor names and logos are not covered by the software license,
   and link the logos' notice (`assets/brand/LICENSE.md`), the repository's
-  `BRANDING.md`, and the [Soundor Brand Guidelines](https://soundor.dev/brand).
+  `BRANDING.md`, and the [Soundor Brand Guidelines](https://soundor.dev/brand/).
 - Keep every project-specific legal notice: third-party attribution, font and
   icon licenses, earlier license grants, and the history of a license change.
   The template's wording is a minimum, not a replacement.
