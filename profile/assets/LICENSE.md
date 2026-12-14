@@ -10,7 +10,7 @@ which applies to the documentation, templates, and configuration.
 You may use them, unmodified, to refer to Soundor: in articles,
 documentation, tutorials, talks, videos and listings, and to link to the
 project. Please follow the
-[Soundor Brand Guidelines](https://soundor.dev/brand), which ask that you do
+[Soundor Brand Guidelines](https://soundor.dev/brand/), which ask that you do
 not use them in a way that suggests your project is an official Soundor
 release or is endorsed by Soundor. Any other use needs permission: open an
 issue at https://github.com/soundor/soundor/issues. All other rights are

@@ -49,4 +49,4 @@ The documentation, templates, and configuration in this repository are
 The Soundor name and logos are not part of that license: the logo files in
 [`profile/assets`](profile/assets) have their own
 [notice](profile/assets/LICENSE.md). See [BRANDING.md](BRANDING.md) and the
-[Soundor Brand Guidelines](https://soundor.dev/brand).
+[Soundor Brand Guidelines](https://soundor.dev/brand/).

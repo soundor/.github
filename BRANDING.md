@@ -3,7 +3,7 @@
 This repository is the Soundor organization's own: its GitHub profile,
 engineering standards, and README templates. It is part of the official
 Soundor ecosystem. The canonical guidelines for the Soundor name and logos are
-the [Soundor Brand Guidelines](https://soundor.dev/brand); this file is a
+the [Soundor Brand Guidelines](https://soundor.dev/brand/); this file is a
 summary.
 
 ## The content is yours to use

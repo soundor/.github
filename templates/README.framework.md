@@ -114,4 +114,4 @@ before a large pull request{{CONTRIBUTING_LINK}}.
 The Soundor name and the {{PRODUCT_NAME}} logos are not part of the software
 license: the logo files in [`assets/brand`](assets/brand) have their own
 [notice](assets/brand/LICENSE.md). See [BRANDING.md](BRANDING.md) and the
-[Soundor Brand Guidelines](https://soundor.dev/brand).
+[Soundor Brand Guidelines](https://soundor.dev/brand/).
