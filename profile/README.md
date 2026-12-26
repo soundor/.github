@@ -53,18 +53,22 @@ Each one runs as a VST3 on Linux and Windows, and right in your browser.
 
 <a href="https://prism.soundor.dev"><img src="assets/prism.webp" width="640" alt="Soundor Prism: an EQ curve with five numbered bands over a live spectrum, a dynamic bell cutting at 240 Hz with its range shaded, a band inspector with dynamics controls below, and input and output meters."></a>
 
-**[Soundor Prism](https://prism.soundor.dev)** is a parametric equalizer. Shape
-up to 24 bands directly on the response graph, across stereo, left, right, mid,
-or side, and watch the signal in a real-time spectrum analyzer.<br>
+**[Soundor Prism](https://prism.soundor.dev)** is a dynamic equalizer. Shape
+your sound with up to 24 bands, directly on the response graph over a live
+spectrum. Let bands react to the level of the sound, hear only what the EQ
+changes with delta listening, and start from 25 factory presets or save your
+own.<br>
 [Try it](https://prism.soundor.dev/demo) ·
 [Download](https://github.com/soundor/prism/releases/latest) ·
 [Source](https://github.com/soundor/prism)
 
 <a href="https://orbit.soundor.dev"><img src="assets/orbit.webp" width="640" alt="Soundor Orbit: an echo map with three numbered echoes and their fading repeats, above knobs for feedback, tone, motion, spread, and mix, and a Hold button, with the preset menu, theme switch, and Bypass in the header."></a>
 
-**[Soundor Orbit](https://orbit.soundor.dev)** is a three-voice stereo delay.
-Drag each echo on the map to set its timing and level, shape the feedback,
-tone, motion, and stereo spread, and hold the repeats as a loop.<br>
+**[Soundor Orbit](https://orbit.soundor.dev)** is a stereo delay with three
+echoes you play on a map. Drag each one to set its time and level, in sync with
+your project or free. Shape the repeats with feedback, tone, motion, and stereo
+spread, and hold them in a loop while you play over it. Audition presets before
+loading one, or save your own.<br>
 [Try it](https://orbit.soundor.dev/demo) ·
 [Download](https://github.com/soundor/orbit/releases/latest) ·
 [Source](https://github.com/soundor/orbit)
