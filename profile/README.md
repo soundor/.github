@@ -56,7 +56,7 @@ Each one runs as a VST3 on Linux and Windows, and right in your browser.
 **[Soundor Prism](https://prism.soundor.dev)** is a parametric equalizer. Shape
 up to 24 bands directly on the response graph, across stereo, left, right, mid,
 or side, and watch the signal in a real-time spectrum analyzer.<br>
-[Try it](https://prism.soundor.dev) ·
+[Try it](https://prism.soundor.dev/demo) ·
 [Download](https://github.com/soundor/prism/releases/latest) ·
 [Source](https://github.com/soundor/prism)
 
@@ -65,7 +65,7 @@ or side, and watch the signal in a real-time spectrum analyzer.<br>
 **[Soundor Orbit](https://orbit.soundor.dev)** is a three-voice stereo delay.
 Drag each echo on the map to set its timing and level, shape the feedback,
 tone, motion, and stereo spread, and hold the repeats as a loop.<br>
-[Try it](https://orbit.soundor.dev) ·
+[Try it](https://orbit.soundor.dev/demo) ·
 [Download](https://github.com/soundor/orbit/releases/latest) ·
 [Source](https://github.com/soundor/orbit)
 
