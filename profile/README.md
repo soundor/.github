@@ -51,23 +51,23 @@ license.<br>
 Free and open-source audio plugins. Built with Soundor, made for making music.
 Each one runs as a VST3 on Linux and Windows, and right in your browser.
 
-<a href="https://orbit.soundor.dev"><img src="assets/orbit.webp" width="640" alt="Soundor Orbit: an echo map with three numbered delay voices above knobs for feedback, tone, motion, spread, and mix, and a Hold button."></a>
-
-**[Soundor Orbit](https://orbit.soundor.dev)** is a three-voice stereo delay.
-Drag each echo on the map to set its timing and level, shape the feedback,
-tone, motion, and stereo spread, and hold the repeats as a loop.<br>
-[Try it](https://orbit.soundor.dev) ·
-[Download](https://github.com/soundor/orbit/releases/latest) ·
-[Source](https://github.com/soundor/orbit)
-
-<a href="https://prism.soundor.dev"><img src="assets/prism.webp" width="640" alt="Soundor Prism: an EQ curve with five numbered bands over a live spectrum, a band inspector below, and input and output meters."></a>
+<a href="https://prism.soundor.dev"><img src="assets/prism.webp" width="640" alt="Soundor Prism: an EQ curve with five numbered bands over a live spectrum, a dynamic bell cutting at 240 Hz with its range shaded, a band inspector with dynamics controls below, and input and output meters."></a>
 
 **[Soundor Prism](https://prism.soundor.dev)** is a parametric equalizer. Shape
 up to 24 bands directly on the response graph, across stereo, left, right, mid,
 or side, and watch the signal in a real-time spectrum analyzer.<br>
-[Try it](https://prism.soundor.dev) ·
+[Try it](https://prism.soundor.dev/demo) ·
 [Download](https://github.com/soundor/prism/releases/latest) ·
 [Source](https://github.com/soundor/prism)
+
+<a href="https://orbit.soundor.dev"><img src="assets/orbit.webp" width="640" alt="Soundor Orbit: an echo map with three numbered echoes and their fading repeats, above knobs for feedback, tone, motion, spread, and mix, and a Hold button, with the preset menu, theme switch, and Bypass in the header."></a>
+
+**[Soundor Orbit](https://orbit.soundor.dev)** is a three-voice stereo delay.
+Drag each echo on the map to set its timing and level, shape the feedback,
+tone, motion, and stereo spread, and hold the repeats as a loop.<br>
+[Try it](https://orbit.soundor.dev/demo) ·
+[Download](https://github.com/soundor/orbit/releases/latest) ·
+[Source](https://github.com/soundor/orbit)
 
 ## Built in the open
 
